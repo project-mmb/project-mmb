@@ -1,5 +1,5 @@
 #  About Me:
-Hey there! Thank you for checking out my GitHub profile. I mainly use this for my school projects. I keep most of my projects on my portfolio site you can find in my repositories. I hope you like what you see here
+Hey there! Thank you for checking out my GitHub profile. I mainly use this for my school projects. I keep most of my projects on my portfolio site you can find in my repositories. I hope you like what you see here:)
 
 ![GIF](./readmemedia/readmegif.gif)
 
